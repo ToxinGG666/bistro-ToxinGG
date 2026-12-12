@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>品牌故事 Story | 霧嶼餐酒館 L'Île de Brume</title>
+  <meta name="description" content="認識霧嶼餐酒館的品牌起源、主廚林硯的義法料理哲學、汐霧鎮風土合作小農，以及空間與料理攝影牆。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="霧嶼餐酒館首頁">
+        <span class="brand-logo__en">L'Île de Brume</span>
+        <span class="brand-logo__zh">霧嶼餐酒館</span>
+      </a>
+
+      <nav class="nav-links" aria-label="主導覽列">
+        <a href="index.html" class="nav-link">首頁<span>Home</span></a>
+        <a href="menu.html" class="nav-link">主廚菜單<span>Menu</span></a>
+        <a href="story.html" class="nav-link is-active">品牌故事<span>Story</span></a>
+        <a href="reserve.html" class="nav-link">訂位與交通<span>Reserve</span></a>
+      </nav>
+
+      <a href="reserve.html" class="btn btn--outline nav-cta">立即訂位</a>
+
+      <button class="nav-toggle" type="button" aria-label="開啟導覽選單" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" aria-label="手機版導覽">
+    <a href="index.html" class="nav-link">首頁 <span>Home</span></a>
+    <a href="menu.html" class="nav-link">主廚菜單 <span>Menu</span></a>
+    <a href="story.html" class="nav-link is-active">品牌故事 <span>Story</span></a>
+    <a href="reserve.html" class="nav-link">訂位與交通 <span>Reserve</span></a>
+    <a href="reserve.html" class="btn btn--primary" style="margin-top: 1rem;">預約暮色席次</a>
+  </nav>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Brand Story &amp; Culinary Soul</span>
+        <h1 class="page-banner__title">從舊燈塔石階開始的火光</h1>
+        <p class="page-banner__desc">
+          「L'Île de Brume」意為霧中之島。2022 年秋末，我們修復了汐霧鎮港邊一棟百年玄武岩鹽倉，點起磚窯裡的第一縷龍眼木炊煙，希望成為夜色裡一處讓人安心卸下疲憊的食肆。
+        </p>
+      </div>
+    </section>
+
+    <!-- Chef Bio -->
+    <section class="section">
+      <div class="container grid-2">
+        <div class="framed-image" data-reveal>
+          <img src="assets/images/chef-hearth.jpg" alt="主廚林硯於廚房窯火旁專注擺盤" />
+        </div>
+
+        <div data-reveal>
+          <span class="eyebrow">Executive Chef · Yan Lin</span>
+          <h2 class="section-title">主廚 林硯：把旅途記憶揉進每一道醬汁</h2>
+          <p class="section-subtitle">12 years between Lyon bistros, Piedmont pasta rooms, and the misty coast.</p>
+
+          <blockquote class="quote-block">
+            「好的餐酒館不該讓人正襟危坐，而是當酒杯碰在一起、刀叉切開酥脆鴨皮的那一刻，你會突然想起某個值得珍惜的夜晚。」
+            <cite>— Chef Yan Lin 林硯</cite>
+          </blockquote>
+
+          <p style="color: var(--text-secondary);">
+            曾於法國里昂傳統小館擔任醬汁領班、並在北義皮埃蒙特跟隨老奶奶學習手工切麵的林硯，回返汐霧鎮後，決定不做繁複炫技的套餐，而是回到料理的本質：精準火候、飽滿的動物油脂與發酵酸香，以及與風土共鳴的單點佳餚。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Terroir & Local Artisans -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">Ingredients &amp; Terroir</span>
+          <h2 class="section-title">食材溯源：來自霧與潮汐的風土夥伴</h2>
+          <p class="section-subtitle">Sourced within 40km of Misty Harbour.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="artisan-card" data-reveal>
+            <span class="artisan-card__region">白沙灣曬鹽場 · Tidal Salt Flats</span>
+            <h3>手採潮汐鹽之花</h3>
+            <p>
+              僅於晴朗落日退潮後兩小時以竹耙撈取鹽面結晶，結晶片薄而帶有溫潤海藻甜韻，是我們牛排與黑巧克力塔的靈魂收尾。
+            </p>
+          </article>
+
+          <article class="artisan-card" data-reveal>
+            <span class="artisan-card__region">青嵐山霧果園 · Mist Orchard</span>
+            <h3>日夜溫差孕育的黑無花果</h3>
+            <p>
+              海拔六百公尺的霧氣與充足日照讓無花果皮薄糖度高。每天清晨現摘直送廚房，無論直火炙烤或熬製黑莓無花果醬都極具香氣。
+            </p>
+          </article>
+
+          <article class="artisan-card" data-reveal>
+            <span class="artisan-card__region">舊港柴燒陶坊 · Harbour Kiln</span>
+            <h3>天然落灰陶器與餐具</h3>
+            <p>
+              店內使用的炭黑色石器餐盤皆與港區陶藝師聯手燒製，粗糙礦石肌理能減緩熱度散失，讓手作麵點上桌時仍保有溫熱手感。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Space & Craft Gallery with Lightbox -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <span class="eyebrow">Atmosphere Gallery</span>
+          <h2 class="section-title">空間與料理氛圍攝影牆</h2>
+          <p class="section-subtitle">點擊任一張照片，近距離欣賞霧嶼的細節與故事</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button
+            type="button"
+            class="gallery-item"
+            data-reveal
+            data-lightbox-img="assets/images/hero-bistro.jpg"
+            data-lightbox-title="主用餐區 · 黃昏拱窗與燭影"
+            data-lightbox-desc="百年玄武岩牆面搭配訂製胡桃木桌與黃銅燭台，拱形鐵窗外即是石階街區的黃昏海霧。"
+          >
+            <img src="assets/images/hero-bistro.jpg" alt="霧嶼餐酒館主用餐區與拱窗夜景" />
+            <div class="gallery-item__caption">
+              <strong>主用餐區 · 黃昏拱窗</strong>
+              <span>點擊放大瀏覽故事</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-reveal
+            data-lightbox-img="assets/images/bistro-bar.jpg"
+            data-lightbox-title="胡桃木酒單吧台 · 微醺席次"
+            data-lightbox-desc="專為單人獨酌與深夜對飲設計的八席吧台區，背光琥珀酒架收藏逾七十款舊世界自然酒與經典調酒。"
+          >
+            <img src="assets/images/bistro-bar.jpg" alt="胡桃木吧台與背光酒架" />
+            <div class="gallery-item__caption">
+              <strong>胡桃木吧台 · 深夜小酌</strong>
+              <span>點擊放大瀏覽故事</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-reveal
+            data-lightbox-img="assets/images/chef-hearth.jpg"
+            data-lightbox-title="磚砌龍眼木炭火窯區"
+            data-lightbox-desc="開放式廚房一隅的龍眼木炭火區，將直火的淡淡煙燻木香與熱度鎖入每一份肉品與蔬食料理。"
+          >
+            <img src="assets/images/chef-hearth.jpg" alt="主廚與龍眼木炭火廚房" />
+            <div class="gallery-item__caption">
+              <strong>開放式窯火出餐台</strong>
+              <span>點擊放大瀏覽故事</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-reveal
+            data-lightbox-img="assets/images/dish-pasta.jpg"
+            data-lightbox-title="晨間手揉的蛋黃細扁麵"
+            data-lightbox-desc="堅持每日現揉，使用有機放牧蛋黃揉製出飽滿彈牙的麵體，只為了好好巴住黑松露奶油乳化醬汁。"
+          >
+            <img src="assets/images/dish-pasta.jpg" alt="黑松露手桿細扁麵特寫" />
+            <div class="gallery-item__caption">
+              <strong>黑松露手桿細扁麵</strong>
+              <span>點擊放大瀏覽故事</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-reveal
+            data-lightbox-img="assets/images/dish-duck.jpg"
+            data-lightbox-title="十四日熟成胭脂鴨胸"
+            data-lightbox-desc="低溫熟成濃縮鴨肉風味，鐵鍋慢逼出酥脆鴨皮，佐以黑莓雪莉酒醬平衡豐腴脂香。"
+          >
+            <img src="assets/images/dish-duck.jpg" alt="脆皮熟成胭脂鴨胸擺盤" />
+            <div class="gallery-item__caption">
+              <strong>脆皮熟成胭脂鴨胸</strong>
+              <span>點擊放大瀏覽故事</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-reveal
+            data-lightbox-img="assets/images/wine-dessert.jpg"
+            data-lightbox-title="深夜甜點與黑皮諾餐酒搭"
+            data-lightbox-desc="在晚餐的最後，以炙燒無花果塔與煙燻香草冰淇淋搭配柔和的黑皮諾，為微醺夜色畫下溫柔句點。"
+          >
+            <img src="assets/images/wine-dessert.jpg" alt="無花果塔與黑皮諾紅酒" />
+            <div class="gallery-item__caption">
+              <strong>無花果塔與微醺夜色</strong>
+              <span>點擊放大瀏覽故事</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container" data-reveal>
+        <span class="eyebrow" style="justify-content: center;">Visit Us</span>
+        <h2 class="section-title">走進舊燈塔石階 17 號的夜晚</h2>
+        <p>瀏覽本季菜色，或直接預留靠窗霧景雙人席與吧台搖滾區。</p>
+        <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem;">
+          <a href="menu.html" class="btn btn--outline">探索主廚菜單</a>
+          <a href="reserve.html" class="btn btn--primary">立即線上訂位</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="gallery-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="攝影作品詳細視窗">
+    <div class="lightbox__dialog">
+      <button type="button" class="lightbox__close" aria-label="關閉放大視窗">×</button>
+      <img src="" alt="" class="lightbox__img" />
+      <div class="lightbox__body">
+        <h3 class="lightbox__title"></h3>
+        <p class="lightbox__desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">
+            <span class="brand-logo__en">L'Île de Brume</span>
+            <span class="brand-logo__zh">霧嶼餐酒館</span>
+          </a>
+          <p style="margin-top: 1rem; color: var(--text-secondary); font-size: 0.9rem; max-width: 34ch;">
+            汐霧鎮潮汐港區義法炭火餐酒館。手工蛋麵、自然酒與緩慢流動的夜晚。
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">首頁 Home</a></li>
+            <li><a href="menu.html">主廚菜單 Menu</a></li>
+            <li><a href="story.html">品牌故事 Story</a></li>
+            <li><a href="reserve.html">訂位與交通 Reserve</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Hours</h3>
+          <ul class="footer-links" style="color: var(--text-secondary); font-size: 0.9rem;">
+            <li>週三 — 週日：17:30 – 23:30</li>
+            <li>最後點餐：22:15</li>
+            <li>週一、週二固定公休</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contact</h3>
+          <ul class="footer-links" style="color: var(--text-secondary); font-size: 0.9rem;">
+            <li>汐霧鎮 · 潮汐港區舊燈塔石階 17 號</li>
+            <li>電話：02-8900-1742</li>
+            <li>LINE：@liledebrume</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 L'Île de Brume 霧嶼餐酒館. All rights reserved.</span>
+        <span>未成年請勿飲酒 · 飲酒過量有害健康</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
